@@ -144,7 +144,7 @@ final class WebViewController: UIViewController, WKScriptMessageHandler, WKNavig
 
     private func evalJs(_ code: String) {
         DispatchQueue.main.async { [weak self] in
-            self?.webView?.evaluateJavascript(code, completionHandler: nil)
+            self?.webView?.evaluateJavaScript(code, completionHandler: nil)
         }
     }
 
